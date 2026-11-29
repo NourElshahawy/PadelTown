@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# PadelTown
 
-First, run the development server:
+A padel court booking platform with player, owner and admin areas.
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/GSAP-88ce02?style=flat-square&logo=greensock&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/Sass-cc6699?style=flat-square&logo=sass&logoColor=white" />
+
+</div>
+
+## Features
+
+- Browse and filter courts, with a results toolbar and filter sidebar
+- Court booking flow with a confirmation page
+- Find a playing partner
+- Tournaments and a news section
+- Register, login, forgot and reset password, complete profile
+- Owner dashboard and admin area
+- Transactional email with Resend, sitemap and robots
+
+## Tech stack
+
+Next.js (App Router), React, GSAP, Swiper, AOS, Recharts, React Hook Form, Axios, Bootstrap, Sass, Supabase, Resend.
+
+## Run locally
 
 ```bash
+npm install
+cp .env.example .env.local   # then fill in the values
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Required variables: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `NEXT_PUBLIC_SITE_URL`, `RESEND_API_KEY`, `RESEND_FROM_EMAIL`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Author
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Nour Elshahawy**, Frontend Developer · [Portfolio](https://portofolio-iota-beryl-15.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nour-elshahawy-920a6b238/)
